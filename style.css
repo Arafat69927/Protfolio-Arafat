@@ -1,0 +1,307 @@
+*{
+margin:7;
+padding:0;
+box-sizing: border-box;
+text-decoration: none;
+border-radius: 30px;
+}
+.navbar{
+background-color: gray;
+padding-right: 15px;
+padding-left: 15px;
+padding:5px;
+}
+.navdiv{
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+}
+.logo a:hover{
+color:antiquewhite
+}
+.logo a{
+font-size: 35px;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+font-weight: bolder;
+padding-left: 30px;
+color:white;
+}
+li{
+display: inline-block;
+list-style: none;
+}
+li a:hover{
+color: wheat;
+}
+li a{
+margin-right: 25px;
+padding-left: 20px;
+font-size:20px;
+font-weight: bolder;
+color:whitesmoke;
+font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+ /* .active{
+color:black;
+ } */
+
+.container{
+width:100%;
+height:50%;
+display:flex;
+align-items:center;
+justify-self: center;
+
+}
+
+input{
+width: 30px;
+padding: 15px 40px 15px 15px;
+
+font-size: 15px;
+font-weight: 500;
+letter-spacing:0.1rem;
+text-transform: uppercase;
+border-radius: 20px;
+border: none;
+outline: none;
+transition: width 0.5s ease;
+cursor: pointer;
+font-weight: bolder;
+/* background-color: black; */
+}
+
+/* input:focus{
+width:350px;
+padding-left:30px;
+} */
+/* 
+i{
+position:relative;
+left: -50px;
+pointer-events:none;
+} */
+
+.container{
+padding-left: 370px;
+}
+.container i{
+font-size: 30px;
+
+}
+
+
+.container p{
+font-size: 15px;
+font-weight: bolder;
+}
+/* p{
+font-size: 15px;
+padding-left: 800px;
+} */
+
+img{
+margin-top: 70px;
+height:400px;
+margin-left: 50px;
+}
+
+/* img{
+-webkit-filter: grayscale(90%);
+filter: grayscale(90%);
+} */
+
+.column{
+
+width: 41%;
+float: left;
+margin-left:px;
+margin-top: px;
+
+}
+
+.column-2 h1 {
+font-size: 30px;
+padding-top: 190px;
+margin-left: 0px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color:gainsboro
+}
+.column-2  p{
+margin-left: 0px;
+font-size:22px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+margin-bottom: 53px;
+}
+
+.container-i{
+padding-left: 1300px;
+font-size: 20px;
+cursor: pointer;
+
+}
+ .icon a {
+padding-right:20px;
+color:gainsboro;
+}
+ .icon a:hover{
+color:#FF035D;
+
+}
+
+ .icon i2:hover{
+color:#0077B5;
+}
+ .icon i3:hover{
+color:#080808;
+}
+
+ .icon{
+padding-left:150px;
+font-size: 20px;
+
+
+}
+
+
+span a{
+
+   color:lightslategrey;
+    font-size: 20px;
+}
+
+
+
+.text-warpper a{
+  color:#080808;
+}
+ 
+
+.text-warpper{
+width:100%;
+padding-bottom: 100px;
+
+display: flex;
+justify-content: flex;
+/* background-color: yellow; */
+color:red;
+overflow: hidden;
+margin-top: 00px;
+cursor: pointer;
+
+}
+
+
+ h3{
+    
+font-size: 18px;
+text-transform: uppercase;
+white-space: nowrap;
+padding: 0 0 0 7rem;
+letter-spacing: 1px;
+animation: move-rtl 7000ms linear infinite;
+}
+
+@keyframes move-rtl{
+
+
+    0%{
+    transform:translateX() ;
+    }
+    100%{
+
+    transform: translateX(-100%);
+   
+    }
+}
+
+
+
+ 
+  /* ----------phone responsive--------------- */
+@media only screen and (max-width:600px){
+
+.logo a{
+font-size: 14px;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif ;
+font-weight: bolder;
+padding-left: 10px;
+color:white;
+}
+
+li a{
+margin-right: 2px;
+padding-left: px;
+font-size: 10px;
+font-weight: bolder;
+color:whitesmoke;
+font-family:Verdana, Geneva, Tahoma, sans-serif ;
+}
+
+
+
+.container {
+padding:0  0 10px;
+padding-top:px;
+margin:0px;
+}
+.container p{
+  font-size: 13px;
+  
+}
+
+ .icon a {
+font-size: 14px;
+color:gainsboro;
+}
+
+img{
+margin-top: 0px;
+height: 220px;
+margin-left:20px;
+}
+
+
+.column-2 h1 {
+
+padding:10px;
+/* margin-left: 0px; */
+margin-top:250px;
+padding-left: 120px;
+font-size: 14px;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color:gainsboro;
+}
+
+
+.column{
+
+width: 20%;
+margin-left:0px;
+margin-top: px;
+
+}
+.column-2  p{
+padding-left: px;
+margin-top:20px;
+text-align: center;
+justify-content: center;
+font-size:14px;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+
+ h3{
+
+font-size: 13px;
+text-transform: uppercase;
+white-space: nowrap;
+padding: 0 0 0 7rem;
+letter-spacing: 1px;
+animation: move-rtl 7000ms linear infinite;
+}
+
+} 
+
